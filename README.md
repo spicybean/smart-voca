@@ -8,8 +8,8 @@ AI기반프로그래밍 2026-2 기말과제 제출 리포입니다. 영단어를
 |---|---|---|
 | VOCA-FR-001 | 영단어와 뜻 직접 입력 | 구현 (`/words`) |
 | VOCA-FR-002 | 단어 목록 보기 | 구현 (`/words`) |
-| VOCA-FR-003 | 수정, 삭제 | 구현 (`/words/<id>/edit`, `/words/<id>/delete`) |
-| VOCA-FR-004 | CSV 일괄 등록 (중복 처리 정책 문서화) | 구현 (`/words/import`) |
+| VOCA-FR-002 | 수정, 삭제 | 구현 (`/words/<id>/edit`, `/words/<id>/delete`) |
+| VOCA-FR-003 | CSV 일괄 등록 (중복 처리 정책 문서화) | 구현 (`/words/import`) |
 | VOCA-FR-004 | 영단어 또는 뜻으로 검색 | 구현 (`/words?q=`) |
 | VOCA-FR-011 | 하루 학습량에 따른 일차별 진도 | 구현 (`/memorize`) |
 | VOCA-FR-012 | 카드 한 장씩 보고 뜻 확인 | 구현 (`/memorize`) |
